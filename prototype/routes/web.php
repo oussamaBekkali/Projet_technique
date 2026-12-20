@@ -1,12 +1,11 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\SommeController;
 
 
 Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/somme/{x}/{y}', function ($x, $y) {
-    return view('somme', ["x" => $x, "y" => $y]);
-});
+Route::get('/somme/{x}/{y}', [SommeController::class, 'show']);

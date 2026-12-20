@@ -18,7 +18,7 @@
         <h2 class="text-2xl font-bold text-center"> calculator </h2>
         <p class="text-lg text-gray-700">x est {{$x}}</p>
         <p class="text-lg text-gray-700">y est {{$y}}</p>
-        <p class=" text-xl font-bold text-blue-600"> la somme est {{$x + $y}}</p>
+        <p class=" text-xl font-bold text-blue-600"> la somme est {{$result}}</p>
     </div>
 
 </body>

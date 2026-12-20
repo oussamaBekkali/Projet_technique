@@ -62,7 +62,15 @@
                             <span>
                                 Read the
                                 <a href="https://laravel.com/docs" target="_blank" class="inline-flex items-center space-x-1 font-medium underline underline-offset-4 text-[#f53003] dark:text-[#FF4433] ml-1">
-                                    <span>Documentation</span>
+                          
+  Press Ctrl+C to stop the server
+
+^C%                                                         
+➜  prototype git:(sprint-0) ✗ php artisan config:clear  
+
+   INFO  Configuration cache cleared successfully.  
+
+➜  prototype git:(sprint-0) ✗           <span>Documentation</span>
                                     <svg
                                         width="10"
                                         height="11"
